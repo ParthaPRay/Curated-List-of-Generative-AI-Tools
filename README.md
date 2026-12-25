@@ -1629,6 +1629,7 @@ As of December, 2023, we show the most used tool sets in generative AI developme
 4. Character.AI - Character.AI lets you create characters and chat to them.
 5. ChatPDF - Chat with any PDF.
 5. ChatSonic - An AI-powered assistant that enables text and image creation.
+6. [Seb AI](https://sebaioffical.lovable.app) - Free AI chat, no sign-up needed; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, API available. All models trained by Seb AI Inc.
 
 
 # References
